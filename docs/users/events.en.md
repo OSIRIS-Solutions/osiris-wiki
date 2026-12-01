@@ -37,7 +37,7 @@ If activated, you can also link your event to research areas or keywords
 Your created event looks like this
 ///
 
-As you can see, you can of course edit or delete your event. To the right of the display shown here is the description you have entered or the longer title of the event.
+You can edit or delete the event from its detail page. The event description appears above the other details. From OSIRIS **3.0.0** (beta), longer descriptions initially appear as a preview. Use **Show more** to expand the full text and **Show less** to collapse it again. Images fit within the available width and screen height.
 
 ## Participation in events
 
@@ -55,6 +55,25 @@ The number on the buttons shows you how many users have already registered their
 On the event page, you can see which people from your organisation are still interested in or even attending the event
 ///
 
+
+## Invite people to an event
+
+<!-- md:version 3.0.0 -->
+
+From OSIRIS **3.0.0** (beta), you can draw other people's attention to an event. You need the **Invite people to events** permission (`conferences.invite`). If **Invite people** is not shown, contact your administrator.
+
+1. Open the event detail page and click **Invite people**.
+2. Search for the recipients in the selection field. You can select multiple people and remove individual selections. Active people with an OSIRIS username are available, except yourself. You can invite up to **100 people** per submission.
+3. Optionally add a **Personal message** of up to **2000 characters**. The same message is sent to all selected recipients and appears as a quote in the invitation.
+4. Click **Send invitations**. Use **Cancel** or close the dialog to return to the event without sending anything.
+
+The selected people receive a message in their OSIRIS inbox with your name, the event title and your optional personal message.
+
+### Receive an invitation
+
+Open the invitation in your inbox and click **View event**. On the event page, you can choose to participate or show interest and withdraw either choice later.
+
+**An invitation does not automatically add you as a participant or an interested person.** You can mark the message as read or delete it like other inbox messages. Deleting the message does not decline the invitation or change any participation or interest you have already recorded.
 
 ## Link an event to an activity
 
