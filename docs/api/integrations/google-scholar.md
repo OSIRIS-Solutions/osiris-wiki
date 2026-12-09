@@ -1,5 +1,10 @@
 # Google Scholar
 
+<!-- md:version 3.0.0 -->
+
+!!! warning "Schnittstelle nicht verfügbar"
+    Der Google-Scholar-Import und die Route `GET /api/google` sind deaktiviert. Die folgenden Angaben dokumentieren die bisherige Schnittstelle. Nutze für Publikationsimporte die verfügbaren Wege über OpenAlex, ORCID oder DOI.
+
 ## `GET /api/google`
 
 Reads a Google Scholar profile or publication details by scraping Scholar pages. This route does not check the OSIRIS API key.
@@ -64,3 +69,11 @@ Document mode returns `title`, `doi` (empty string if not extracted), and additi
 #### Availability and Errors
 
 Missing `user` produces an empty response body, not a structured parameter error. Scholar blocking, unavailable pages, or markup changes can yield empty fields or a non-JSON PHP error. The local profile test returned `total_citations: null` and empty arrays; the document test failed to parse an unavailable page. The successful examples above describe the scraper's output schema from the code and are illustrative.
+
+## Verfügbarkeit in OSIRIS 3.0
+
+<!-- md:version 3.0.0 -->
+
+Der Google-Scholar-Import ist in der Oberfläche abgeschaltet, weil automatisierte Abrufe durch eine vorgeschaltete Sitzungsprüfung nicht zuverlässig funktionieren. Gespeicherte Scholar-IDs und Links zu externen Profilen bleiben erhalten.
+
+Auch die Route `GET /api/google` ist deaktiviert. Die oben beschriebenen Parameter und Antwortformen gelten für die bisherige Schnittstelle.

@@ -6,7 +6,7 @@ title: Anlegen und pflegen
 
 <!-- md:version 3.0.0 -->
 
-Diese Anleitung gilt ab **OSIRIS 3.0.0** (Beta). Du benötigst das Recht **Initiativen bearbeiten**. Die Administration kann es deiner Rolle zuweisen; Mitgliedschaft allein genügt nicht. Bezeichnungen und Formularfelder können in eurem Institut abweichen.
+Diese Anleitung gilt ab **OSIRIS 3.0.0**. Du benötigst das Recht **Initiativen bearbeiten**. Die Administration kann es deiner Rolle zuweisen; Mitgliedschaft allein genügt nicht. Bezeichnungen und Formularfelder können in eurem Institut abweichen.
 
 ## Eine Initiative anlegen
 

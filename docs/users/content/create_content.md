@@ -85,3 +85,14 @@ Verknüpfung der Aktivität mit einer Organisationseinheit
 ## Notiz hinzufügen
 
 Unter den Forschungsbereichen hast du noch die Option eine Notiz für deine Co-Autoren und/oder für die Administration zu hinterlassen. Diese Notiz wird in der erstellten Aktivität nur für die betroffenen Personen angezeigt.
+
+## Mehrsprachige Texte und Beschreibungen
+
+<!-- md:version 3.0.0 -->
+
+Bietet euer Formular mehrsprachige Textfelder an, kannst du über den Sprachumschalter Übersetzungen ergänzen. Bei Pflichtfeldern muss die englische Ausgangssprache ausgefüllt sein; Übersetzungen sind optional. In der Anzeige wird die gewählte Oberflächensprache verwendet, sofern dafür ein Text vorhanden ist. Andernfalls erscheint der Ausgangstext.
+
+Längere Beschreibungen und Abstracts werden auf Detailseiten zunächst als Vorschau angezeigt. **Mehr anzeigen** öffnet den vollständigen Text, **Weniger anzeigen** klappt ihn wieder ein. Bilder passen sich der verfügbaren Breite und Bildschirmhöhe an. Diese Darstellung gilt auch für Beschreibungen in Profilen, Organisationseinheiten, Forschungsbereichen, Projekten, Events und Deadlines.
+
+!!! info "Google-Scholar-Import nicht verfügbar"
+    Der Import über Google Scholar ist deaktiviert, da Google automatisierte Abrufe durch eine vorgeschaltete Sitzungsprüfung blockiert. Nutze stattdessen die verfügbaren Importe über OpenAlex, ORCID oder DOI. Gespeicherte Google-Scholar-IDs und Links zu den externen Profilen bleiben erhalten.

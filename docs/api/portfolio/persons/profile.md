@@ -34,20 +34,13 @@ GET /portfolio/person/665ef1234567890abcdef1234?apikey=YOUR_PORTFOLIO_API_KEY
     "last": "Example",
     "academic_title": "Dr.",
     "position": "Researcher",
-    "position_de": "Forschende",
     "depts": [],
     "cv": [],
     "contact": {
       "mail": "alex@example.org"
     },
-    "biography": {
-      "en": "Example biography",
-      "de": null
-    },
-    "research_profile": {
-      "en": "Example research profile",
-      "de": null
-    },
+    "biography": "Example biography",
+    "research_profile": "Example research profile",
     "img": "http://osiris.test/img/no-photo.png",
     "show_image": false,
     "numbers": {
@@ -69,13 +62,13 @@ The example uses illustrative values; the object is abbreviated. Optional stored
 | Field | Description |
 |---|---|
 | `id, displayname, first, last, academic_title` | Person ID and stored name fields. |
-| `position, position_de` | Stored bilingual position. |
+| `position` | Lokalisierter Positionstext oder gespeichertes Sprachobjekt bei `lang=all`; kein separates `position_de`. |
 | `inactive` | Only added as `true` when `is_active` is false. |
-| `depts` | Flattened readable current unit hierarchy: `id`, `name_en`, `name_de`, `unit_en`, `unit_de`, `indent`, and `hasChildren`. |
+| `depts` | Flache aktuelle Einheitenhierarchie mit `id`, lokalisierten `name` und `unit`, `indent` und `hasChildren`; die bisherigen Sprachfelder `name_en`, `name_de`, `unit_en`, `unit_de` werden entfernt. |
 | `cv` | Stored CV array or an empty array. |
 | `contact` | Public email/phone plus non-empty alternative mail, comment, ORCID, Scholar ID, and social links. |
-| `biography, research_profile` | Bilingual objects `{en,de}` with nullable values. |
-| `research` | Optional array of bilingual `{en,de}` research entries. |
+| `biography, research_profile, education` | Lokalisierte Texte bzw. gespeicherte Sprachobjekte bei `lang=all`; ohne vorhandenen Wert gegebenenfalls null. |
+| `research` | Optionale Liste lokalisierter Forschungseinträge; bei `lang=all` bleiben Sprachobjekte erhalten. |
 | `img, show_image` | Absolute profile image or placeholder URL, plus image-display flag. |
 | `highlighted` | Optional visible highlighted activities: `{id,icon,html,print}`; workflow restrictions apply and `**PORTAL**` is removed from HTML. |
 | `numbers` | Counts for `publications`, `activities`, `teaching`, `projects`, and `infrastructures`; source-activity counts may differ from list lengths. |
@@ -98,4 +91,10 @@ When quality workflows are enabled, `portfolio-workflow-visibility` applies: `al
 
 #### Errors
 
-Missing or hidden persons return `404 DataNotFound` with `msg: "Person not found"`.
+Fehlende oder ausgeblendete Personen sowie Funktionsaccounts liefern `404 DataNotFound` mit `msg: "Person not found"`.
+
+#### Sprache
+
+<!-- md:version 3.0.0 -->
+
+`lang` wählt die Inhaltssprache; `lang=all` erhält die Sprachobjekte der ausdrücklich umgestellten Felder. Siehe [lokalisierte API-Felder](../../localization.md), auch für abweichende Formate eingebetteter Projekte.

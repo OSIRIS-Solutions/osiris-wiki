@@ -11,6 +11,7 @@ Returns rendered all activities for the entire Portfolio.
 | `apikey` | string | Portfolio API key, if configured; alternatively use `X-API-Key`. |
 | `limit` | integer | Maximum list rows. A positive value enables shared pagination. |
 | `offset` | integer | List rows to skip with `limit`. Defaults to `0`; negative values become `0`. |
+| `type` | string | Aktivitätskategorie als technischer Code, z. B. `event`; wird zusätzlich zu den Sichtbarkeits- und Subtypfiltern angewendet. |
 | `affiliated` | string | Only the literal value `true` restricts results to stored `affiliated=true`. |
 
 Authentication, pagination, and error envelopes are described in [Portfolio API Basics](index.md). Parameters such as `json`, `filter`, `columns[]`, `full`, and `aggregate` are not supported unless listed here.
@@ -67,3 +68,15 @@ Includes all Portfolio-enabled subtypes, including publications.
 Hidden activities (`hide=true`) are excluded. `affiliated=true` adds an exact stored affiliation filter; other parameter values do not enable it. Rows are sorted by year, month, then day descending.
 
 When quality workflows are enabled, `portfolio-workflow-visibility` applies: `all` imposes no extra restriction; `only-approved` requires `workflow.status=verified`; `approved-or-empty` accepts verified records or records with no workflow/status. This is a configured restriction, not a request parameter.
+
+#### Kategorie und Detailausgabe
+
+<!-- md:version 3.0.0 -->
+
+Der Kategorie-Filter heißt `type`, nicht `category`. Bei `/portfolio/activities` bleiben Publikationssubtypen ausgeschlossen; `/portfolio/all-activities?type=publication` erlaubt Publikationen unter den dort freigegebenen Subtypen. `/portfolio/publications` wertet einen zusätzlichen `type`-Parameter nicht aus. Die Kontextlisten unter Personen, Einheiten, Projekten und Topics übernehmen diesen Filter nicht.
+
+```http
+GET /portfolio/activities?apikey=YOUR_PORTFOLIO_API_KEY&type=event
+```
+
+Die kompakten Listen liefern gespeicherte Darstellungstexte. Für neu gerenderte, sprachabhängige Details und Exporte siehe [gebündelte Aktivitätsdetails](activities.md#gebundelte-aktivitatsdetails).

@@ -1,41 +1,47 @@
 ---
-status: false
 tags:
     - Infrastrukturen
+    - Formulare
+    - Mehrsprachigkeit
     - KDSF
-
 ---
 
 # Infrastrukturen
 
-
-<!-- md:version 1.4.1 -->
 <!-- md:feature -->
 
-Forschungsinfrastrukturen sind, wie Projekte, eine eigene Entität in OSIRIS, die zentral eingeschaltet werden muss. 
+Forschungsinfrastrukturen werden in OSIRIS als eigene Inhalte erfasst. Aktiviere sie unter **Administration → Einstellungen → Funktionen → Forschungsinfrastrukturen**. Die Bezeichnung des Bereichs passt du über die [Sprachverwaltung](../settings/languages.md) an.
 
-## Forschungsinfrastrukturen einschalten
+## Stammdatenformular konfigurieren
 
-Um Forschungsinfrastrukturen in OSIRIS zu aktivieren, musst du zuerst die entsprechenden Einstellungen im Admin-Bereich vornehmen. Gehe dazu in Einstellungen &#8594 Funktionen und aktiviere die Option "Forschungsinfrastrukturen". Du kannst hier auch die Bezeichnung des Bereichs in OSIRIS anpassen. Dementsprechend wird der Name in der linken Leiste angepasst.
+<!-- md:version 3.0.0 -->
 
+Öffne **Administration → Datenmodell & Inhalte → Weitere Datenmodelle** (`/admin/data-model`). Wähle im Abschnitt **Infrastrukturen** den Link **Im Formular-Builder bearbeiten** (`/admin/infrastructures/fields`). Die gemeinsame Konfiguration gilt für die Stammdaten aller Infrastrukturen.
 
-## Datenfelder konfigurieren
-<!-- md:version 1.5.0 --> 
+Im [Formular-Builder](forms.md) kannst du Felder anordnen, beschriften, als Pflicht- oder Kann-Felder einstellen und durch Überschriften, Hinweise und Trennlinien gliedern. [Eigene Datenfelder](../custom_data/custom-fields.md) stehen ebenfalls im Katalog bereit. Die Detailansicht berücksichtigt die konfigurierte Auswahl und Reihenfolge.
 
-Infrastrukturen sind in OSIRIS standardmäßig aufgebaut und enthalten Datenfelder, die vom KDSF vorgegeben sind. Du kannst die vorgegebenen Felder unter Inhalte &#8594 Infrastrukturen inaktivieren. 
+**ID, Name und Laufzeit sind Systemfelder.** Sie bleiben sichtbar und verpflichtend, können aber verschoben werden. Die ID ist nach dem Anlegen unveränderlich. Der Beginn ist erforderlich; ein leeres Ende steht für eine offene Laufzeit.
 
-![Infrastructures_datafields](screenshots/infrastructures_datafields.png)
-///caption
-Auf der Seite **Datenfelder für Infrastrukturen** kannst du vorgegebene Felder inaktivieren und benutzerdefinierte Felder aktivieren 
-///
+## Nützliche Module
 
-Auf dieser Seite findest du auch deine [benutzerdefinierten Felder](/admins/content/custom-fields/), die du hier dem Formular für Infrastrukturen hinzufügen kannst.  
+| Modul | Zweck |
+| --- | --- |
+| `name-loc` | Mehrsprachiger Name, als Systemfeld erforderlich. |
+| `subtitle-loc`, `description-loc` | Mehrsprachiger Untertitel und formatierte Beschreibung. Direkt aufeinanderfolgende Sprachfelder teilen sich einen Umschalter. |
+| `infrastructure-category`, `infrastructure-type`, `infrastructure-access` | Kategorie, Typ und Zugang; Auswahlwerte werden über die gleichnamigen [Vokabulare](../custom_data/vocabulary.md) gepflegt. |
+| `infrastructure-link`, `contact-email` | Webseite und Kontaktadresse. |
+| `infrastructure-collaborative` | Verbundinfrastruktur einschließlich Partnern und Koordinator. |
+| `topics` | Forschungsbereiche bei aktivierter Funktion. |
+| `initiatives`, `objectives` | Zuordnung zu gemeinsamen Vorhaben und Zielen bei aktivierter Initiativen-Funktion. |
 
-Es gibt zudem die Möglichkeit die Auswahl der Werte in den Dropdowns anzupassen. Dafür kannst du auf der [Vokabular-Seite](/admins/content/vocabulary/) Werte ändern oder auch hinzufügen.
+Pflichtangaben in Sprachfeldern beziehen sich auf Englisch; weitere Übersetzungen sind optional. Bei fehlender Übersetzung zeigt OSIRIS den englischen Wert. Die [Sprachverwaltung](../settings/languages.md) legt die angebotenen Sprachen fest.
 
-![infrastructures_vocabulary](screenshots/infrastructures_vocabulary.png)
-///caption
-Auswahl der Werte die für das Feld **Zugang zur Infrastruktur** momentan zur Verfügung stehen, sowie die Option Werte hinzuzufügen. Du kannst die vorhandenen Werte auch ändern
-///
+## Personen und Statistik
 
-Die vorhandenen Werte entsprechen dem Vokabular des KDSF und werden standardmäßig verwendet. 
+Die **Personenverwaltung** bleibt ein separater Bereich und wird nicht über das Stammdatenformular konfiguriert. Auch **Statistikfrequenz und Statistikfelder** bleiben eigene Einstellungen. Zusätzliche Statistikfelder pflegst du über das Vokabular `infrastructure-stats`.
+
+## Übernahme bestehender Daten
+
+Beim Upgrade auf 3.0 wird die bisherige Feldauswahl einschließlich eigener Datenfelder übernommen. Neue Installationen erhalten ein Standardformular. Namen, Untertitel und Beschreibungen werden als Sprachfelder gespeichert: Bisherige Texte werden nach Englisch übernommen, deutsche Angaben bleiben als optionale Übersetzungen erhalten.
+
+Die KDSF-Zuordnungen bleiben als technisches Mapping bestehen; die bisherigen KDSF-Kennzeichnungen in der Infrastruktur-Oberfläche entfallen.

@@ -12,6 +12,8 @@ Returns persons as display-ready profile rows, selected fields, or full stored r
 | `json` | string | JSON-encoded MongoDB filter. Overrides `filter`. |
 | `filter` | object/array or string | Bracket-notation filter or JSON string. Supports special handling of `is_active` and `units`. |
 | `columns[]` | array | Additional stored fields. The base identity and contact fields are always included. |
+| `lang` | string | Inhaltssprache oder `all`; siehe [lokalisierte API-Felder](localization.md). |
+| `include_functional` | boolean | Mit `true` werden Funktionsaccounts in die Treffer einbezogen; standardmäßig ausgeschlossen. |
 | `full` | flag | Returns full stored person records whenever present, including `full=0`. |
 | `path` | string | Base path for profile and department links in the display HTML. Defaults to the OSIRIS root path. |
 | `subtitle` | string | Stored field to show beneath the name. `position` uses the translated position. Defaults to department links. |
@@ -86,3 +88,11 @@ A former employee always receives the former-employee subtitle, even when `subti
 - [Person details](persons/profile.md)
 - [Person unit memberships](persons/units.md)
 - [Person search and aggregation](persons/search.md)
+
+#### Funktionsaccounts und Sprachwerte
+
+<!-- md:version 3.0.0 -->
+
+Der Filter `is_functional != true` wird zusätzlich zu `json` oder `filter` angewendet. Nur `include_functional=true` hebt diesen Standardausschluss auf; weitere Filter bleiben wirksam. Die normale Ausgabe enthält `is_functional` als Boolean. Bei `columns[]` muss das Feld ausdrücklich angefordert werden; `full` liefert den gespeicherten Wert, soweit vorhanden.
+
+`position` folgt `lang`; mit `full` werden auch `research_profile`, `biography`, `education` und die Einträge von `research` lokalisiert. `lang=all` erhält dafür die gespeicherten Sprachobjekte. Vollständige Datensätze sind bei diesen Feldern daher keine unveränderte Rohausgabe. Siehe [Sprachwerte und Ausnahmen](localization.md).

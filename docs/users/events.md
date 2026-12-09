@@ -37,7 +37,15 @@ Falls aktiviert, kannst du dein Event auch mit Forschungsbereichen oder Schlagw�
 So sieht dein erstelltes Event aus
 ///
 
-Wie du siehst, kannst du dein Event natürlich noch bearbeiten oder auch wieder löschen. Rechts neben der hier zu sehenden Anzeige befindet sich die von dir angegebene Beschreibung, bzw. der längere Titel des Events. 
+Wie du siehst, kannst du dein Event natürlich noch bearbeiten oder auch wieder löschen. Die Eventbeschreibung steht auf der Detailseite oberhalb der weiteren Angaben. Längere Beschreibungen werden zunächst als Vorschau angezeigt. Über **Mehr anzeigen** öffnest du den vollständigen Text; **Weniger anzeigen** klappt ihn wieder ein. Bilder werden innerhalb der verfügbaren Breite und Bildschirmhöhe dargestellt.
+
+## Formular und direkte Teilnahme
+
+<!-- md:version 3.0.0 -->
+
+Die Administration konfiguriert das gemeinsame Formular für alle Veranstaltungstypen. Felder, Beschriftungen und Reihenfolge können daher von den Beispielen abweichen. Dieselbe Konfiguration gilt, wenn du ein Event aus einer Aktivität heraus anlegst. Je nach Konfiguration kannst du eigene Datenfelder ausfüllen, Personen zuordnen und Initiativen oder Objectives verknüpfen. Die Detailansicht folgt der konfigurierten Feldauswahl und Reihenfolge.
+
+Für ein eintägiges Event kannst du das Enddatum leer lassen; beim Speichern wird das Startdatum übernommen. Mit **Ich nehme teil** trägst du dich beim Anlegen direkt als teilnehmend ein. Bei bestehenden Events verwaltest du deine Teilnahme auf der Detailseite.
 
 ## Teilnahme an Events
 
@@ -55,6 +63,25 @@ An der Zahl auf den Buttons siehst du, wie viele Nutzende ihre Teilnahme oder In
 Auf der Seite des Events siehst du welche Personen aus deiner Einrichtung sich noch dafür interessieren oder sogar teilnehmen
 ///
 
+
+## Personen zu einem Event einladen
+
+<!-- md:version 3.0.0 -->
+
+Du kannst andere Personen gezielt auf ein Event aufmerksam machen. Voraussetzung ist das Recht **Personen zu Events einladen** (`conferences.invite`). Wenn **Personen einladen** nicht angezeigt wird, wende dich an eure Administration.
+
+1. Öffne die Detailseite des Events und klicke auf **Personen einladen**.
+2. Suche im Auswahlfeld nach den gewünschten Personen. Du kannst mehrere Personen auswählen und einzelne Auswahlen wieder entfernen. Zur Auswahl stehen aktive Personen mit einem OSIRIS-Nutzernamen, außer dir selbst. Pro Versand sind bis zu **100 Personen** möglich.
+3. Ergänze bei Bedarf eine **Persönliche Nachricht** mit bis zu **2000 Zeichen**. Die Nachricht wird allen ausgewählten Personen mitgeschickt und in der Einladung als Zitat angezeigt.
+4. Klicke auf **Einladungen senden**. Mit **Abbrechen** oder dem Schließen des Dialogs kehrst du ohne Versand zum Event zurück.
+
+Die ausgewählten Personen erhalten in ihrer OSIRIS-Inbox eine Nachricht mit deinem Namen, dem Eventtitel und gegebenenfalls deiner persönlichen Nachricht.
+
+### Eine Einladung erhalten
+
+Öffne die Einladung in deiner Inbox und klicke auf **Event ansehen**. Auf der Eventseite kannst du selbst deine Teilnahme oder dein Interesse bekunden und die Auswahl auch wieder zurücknehmen.
+
+**Eine Einladung trägt dich nicht automatisch als teilnehmende oder interessierte Person ein.** Du kannst die Nachricht wie andere Inbox-Nachrichten als gelesen markieren oder löschen. Das Löschen ist keine Absage und verändert eine bereits eingetragene Teilnahme oder ein bestehendes Interesse nicht.
 
 ## Event mit einer Aktivität verknüpfen
 

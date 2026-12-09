@@ -53,3 +53,11 @@ Unknown ID or username:
   "msg": "User not found"
 }
 ```
+
+#### Sprachwerte und Funktionsaccounts
+
+<!-- md:version 3.0.0 -->
+
+`lang` wählt die Inhaltssprache; `lang=all` erhält gespeicherte Sprachobjekte für `position`, `research_profile`, `biography`, `education` und die Einträge von `research`. Das gilt auch bei einer Spaltenauswahl, soweit die Felder darin enthalten sind. Siehe [lokalisierte API-Felder](../localization.md).
+
+Dieser interne Detailendpunkt schließt Funktionsaccounts nicht aus. Ihr gespeichertes `is_functional` ist im vollständigen Datensatz oder mit `columns[]=is_functional` abrufbar. Der Parameter `include_functional` wird hier nicht benötigt.

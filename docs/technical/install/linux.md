@@ -16,7 +16,7 @@ OSIRIS ist eine Webanwendung, die auf einem Linux-Server läuft. Die Installatio
  
 * Linux-Server mit Root-Rechten (wird hier nicht weiter beschrieben)
 * Webserver (Apache2 empfohlen)
-* PHP 8.x (8.4 empfohlen)
+* PHP 8.x (8.4 empfohlen) mit aktivierter **cURL-Erweiterung** (`curl`)
 * MongoDB Server (getestet mit Version 5, 6, 7 und 8)
 * Composer
 * Git
@@ -32,7 +32,7 @@ Installiere Apache2, PHP 8 und benötigte PHP-Module:
 === "Debian"
 
     ```bash
-    sudo apt-get install -y apache2 php php-cli php-pear php-dev php-ldap libzip-dev gcc
+    sudo apt-get install -y apache2 php php-cli php-pear php-dev php-ldap php-curl libzip-dev gcc
     ```
 
 === "CentOS"
@@ -40,6 +40,23 @@ Installiere Apache2, PHP 8 und benötigte PHP-Module:
     ```bash
     sudo yum install -y httpd php php-cli php-pear php-devel php-ldap libzip-devel gcc
     ```
+
+!!! important "PHP-cURL ist erforderlich"
+    OSIRIS benötigt die PHP-Erweiterung **cURL** für ausgehende HTTP-Anfragen, beispielsweise zum Abruf externer Metadaten. Das Kommandozeilenprogramm `curl` allein reicht nicht aus. Composer installiert keine PHP-Erweiterungen.
+
+    Unter Debian/Ubuntu installiert `php-curl` die Erweiterung für die Standard-PHP-Version. Bei einer gezielt installierten PHP-Version verwende das passende Paket, beispielsweise `php8.4-curl` für PHP 8.4. Unter CentOS/Rocky hängt die Paketzuordnung vom verwendeten PHP-Repository ab; mit `dnf provides '*/curl.so'` kannst du das passende Paket ermitteln.
+
+Prüfe, ob cURL für dein Kommandozeilen-PHP geladen ist:
+
+```bash
+php --ri curl
+```
+
+Die Ausgabe muss einen cURL-Abschnitt mit `cURL support => enabled` enthalten. Prüfe außerdem die PHP-Umgebung des Webservers; CLI und Apache beziehungsweise PHP-FPM können unterschiedliche Versionen und Konfigurationen verwenden. Eine kurze [Prüfanleitung](../troubleshooting.md#php-curl-fehlt) hilft dabei.
+
+Starte nach der Installation einer PHP-Erweiterung den verwendeten PHP-Dienst neu: Apache bei `mod_php`, den passenden PHP-FPM-Dienst bei FPM. Passe den Dienstnamen an eure Installation an, beispielsweise `apache2`, `httpd` oder `php8.4-fpm`.
+
+Weitere Informationen: [PHP-cURL installieren](https://www.php.net/manual/de/curl.installation.php), [Debian-Paket php-curl](https://packages.debian.org/bookworm/php-curl).
 
 Apache starten und aktivieren:
 
@@ -148,7 +165,7 @@ git clone https://github.com/OSIRIS-Solutions/osiris.git .
 
 ### 3.3 Composer installieren und Abhängigkeiten auflösen
 
-Composer installiert alle Abhängigkeiten, die OSIRIS benötigt. Das kann einige Minuten dauern.
+Composer installiert die PHP-Bibliotheken, die OSIRIS benötigt. PHP-Erweiterungen wie cURL müssen vorher separat installiert sein. Das kann einige Minuten dauern.
 
 ```bash
 php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
@@ -240,6 +257,7 @@ Zum Schluss sollte die Login-Seite von OSIRIS laden und die Installation somit a
 
 - [X] MongoDB läuft
 - [X] Apache und PHP korrekt installiert
+- [X] PHP-cURL für Webserver und gegebenenfalls CLI aktiviert
 - [X] MongoDB PHP-Treiber Version 1.21.0 aktiv
 - [X] OSIRIS aus Git geladen und Composer-Abhängigkeiten installiert
 - [X] mod\_rewrite aktiv, AllowOverwrite All gesetzt und .htaccess angepasst

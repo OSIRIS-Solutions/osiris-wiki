@@ -187,3 +187,9 @@ This documentation covers all 27 concrete GET endpoints declared with `/api/` in
 ## Initiatives and Objectives
 
 See [Initiatives and Objectives](initiatives.md) for list, detail, parent/objective and related-content endpoints. These routes use the `initiatives.read` client scope, preserve numeric-looking strings, and set HTTP status codes alongside JSON status.
+
+## Sprachwerte
+
+<!-- md:version 3.0.0 -->
+
+Bei entsprechend umgestellten Feldern wählt `lang=de` den deutschen Text und `lang=all` die vollständigen gespeicherten Sprachwerte. Das gilt auch für ausgewählte Felder in vollständigen Personenexporten. Umfang, Fallbacks und Ausnahmen beschreibt [Lokalisierte API-Felder](localization.md).

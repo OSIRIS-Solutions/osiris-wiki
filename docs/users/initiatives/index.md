@@ -7,7 +7,7 @@ title: Initiativen im Überblick
 <!-- md:version 3.0.0 -->
 <!-- md:feature -->
 
-Initiativen und Objectives stehen ab **OSIRIS 3.0.0** zur Verfügung, zunächst als Beta. Je nach Einrichtung heißen sie beispielsweise **Missionen**, **Arbeitsgruppen** oder anders. Diese Anleitung verwendet die Standardnamen. Die [Einordnung der drei Organisationsstrukturen](../../topics/organizational-structure.md) erläutert den Unterschied zu Forschungsbereichen und Organisationseinheiten.
+Initiativen und Objectives stehen ab **OSIRIS 3.0.0** zur Verfügung. Je nach Einrichtung heißen sie beispielsweise **Missionen**, **Arbeitsgruppen** oder anders. Diese Anleitung verwendet die Standardnamen. Die [Einordnung der drei Organisationsstrukturen](../../topics/organizational-structure.md) erläutert den Unterschied zu Forschungsbereichen und Organisationseinheiten.
 
 ## Den Bereich öffnen
 

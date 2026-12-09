@@ -37,3 +37,23 @@ Historie mit Details zu Änderungen an dem Antrag
 Unter dem Tab **Dokumente** kannst du deinem Antrag verschieden Unterlagen hinzufügen und somit zentral für alle Beteiligten zur Verfügung stellen.
 
 Wie du siehst, wird dein Projekt auch automatisch [Organisationseinheiten](/users/units/) hinzugefügt. Dies richtet sich nach den Personen, die mit dem Projekt verknüpft worden sind.
+
+## Formular und Sprachen
+
+<!-- md:version 3.0.0 -->
+
+Die Administration bestimmt Felder, Pflichtangaben und Gliederung für jeden Projekttyp und jede Phase. Die Detailansicht folgt ebenfalls dieser Konfiguration. Für Kurzname, Titel und Zusammenfassung können mehrsprachige Felder angeboten werden. Bei Pflichtfeldern ist die englische Ausgangssprache erforderlich; weitere Übersetzungen sind optional.
+
+## Beteiligte Personen zuordnen
+
+<!-- md:version 3.0.0 -->
+
+Im Personenfeld wählst du die beteiligten Personen und ordnest ihnen eine Projektrolle sowie Organisationseinheiten zu. Mit **Person hinzufügen** ergänzt du weitere Einträge.
+
+=== "Projekt"
+
+    Die Mitgliedschaft gilt standardmäßig für die gesamte Projektlaufzeit. Über das **Uhr-Symbol** einer Person kannst du einen abweichenden Beginn oder ein abweichendes Ende eintragen. Wenn du die individuellen Datumsfelder wieder ausschaltest, gilt erneut die Projektlaufzeit.
+
+=== "Antrag"
+
+    Personen, Rollen und Organisationseinheiten werden ohne Mitgliedschaftszeitraum erfasst. In der Ablehnungsphase musst du die Personen nicht erneut zuordnen.

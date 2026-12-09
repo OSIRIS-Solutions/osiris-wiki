@@ -6,7 +6,7 @@ title: Inhalte zuordnen
 
 <!-- md:version 3.0.0 -->
 
-Diese Funktion ist ab **OSIRIS 3.0.0** (Beta) verfügbar. Die Administration bestimmt, welche Formulare ein Feld für Initiativen oder Objectives enthalten und ob die Auswahl verpflichtend ist. Die Felder können für Aktivitäten, Projekte und Anträge, Events, Deadlines und Infrastrukturen angeboten werden.
+Diese Funktion ist ab **OSIRIS 3.0.0** verfügbar. Die Administration bestimmt, welche Formulare ein Feld für Initiativen oder Objectives enthalten und ob die Auswahl verpflichtend ist. Die Felder können für Aktivitäten, Projekte und Anträge, Events, Deadlines und Infrastrukturen angeboten werden.
 
 ## Initiativen direkt auswählen
 

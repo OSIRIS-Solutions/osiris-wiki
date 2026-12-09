@@ -1,5 +1,8 @@
 ---
 status: false
+tags:
+  - Profil
+  - Personen
 ---    
 # Deine Startseite
 
@@ -82,3 +85,39 @@ Du kannst einem anderen User die Pflege deines Profils übertragen. Dies ist zum
 ### Einstellungen
 
 Hier kannst du noch kleinere Einstellungen vornehmen, beispielsweise ob die Coins und Errungenschaften (falls aktiviert) auf deinem Profil sichtbar sind oder nicht.
+
+## Zugehörigkeiten
+
+<!-- md:version 3.0.0 -->
+
+Im Profilreiter **Zugehörigkeiten** findest du Forschungsbereiche, Organisationseinheiten und direkte Mitgliedschaften in Initiativen. Aktuelle, zukünftige und vergangene Zugehörigkeiten werden getrennt angezeigt. Vergangene Einträge kannst du aufklappen.
+
+Die Zeitleiste zeigt die bekannten Mitgliedschaftszeiträume der Organisationseinheiten, auch bei mehreren getrennten Zeiträumen in derselben Einheit. Ist nur ein Enddatum bekannt, wird es als Markierung dargestellt. Undatierte Zugehörigkeiten bleiben ohne Zeitraum sichtbar. Zugehörigkeiten zu übergeordneten Einheiten, die sich aus einer untergeordneten Einheit ergeben, sind als abgeleitet gekennzeichnet.
+
+!!! info "Mitgliedschaft in Initiativen"
+    Eine Initiative erscheint hier, wenn du in ihrem Personenfeld eingetragen bist und sie sehen darfst. Verknüpfte Projekte oder Publikationen allein begründen keine Mitgliedschaft.
+
+## Kontakt-Button
+
+<!-- md:version 3.0.0 -->
+
+Wenn eure Einrichtung den Kontakt-Button aktiviert hat, kannst du Personen direkt aus ihrem Profil per E-Mail, Slack, Microsoft Teams oder Matrix kontaktieren. Der Hauptbutton öffnet den bevorzugten Kontaktweg; der Pfeil daneben zeigt weitere verfügbare Möglichkeiten.
+
+Unter **Profil bearbeiten → Kontakt** hinterlegst du deine E-Mail-Adresse und die Links zu deinen sozialen Medien, darunter Slack, Teams und Matrix. Im selben Bereich kannst du den Kontakt-Button deaktivieren oder deinen bevorzugten Kontaktweg auswählen. Verfügbar sind nur Kontaktwege, die eure Einrichtung erlaubt und die du im Profil hinterlegt hast. Ohne passende Kontaktdaten erscheint kein Button.
+
+## Profilvorschau
+
+<!-- md:version 3.0.0 -->
+
+Öffne in deinem Profil **Weitere Optionen → So sehen andere dein Profil**. Sie blendet persönliche Aktionen und Inhalte der Eigenansicht aus. Mit **Vorschau beenden** kehrst du zurück. Bei aktiviertem Portfolio findest du im selben Menü auch dessen Profilvorschau.
+
+!!! note "Berechtigungen bleiben erhalten"
+    Die Vorschau verwendet weiterhin die Rechte deines angemeldeten Accounts. Sie simuliert keine andere Rolle.
+
+## Mehrsprachige Profilangaben
+
+<!-- md:version 3.0.0 -->
+
+Für Position, Forschungsprofil, Biografie, Ausbildung und Forschungsinteressen sind mehrsprachige Angaben möglich, soweit die entsprechenden Felder von eurer Einrichtung angeboten werden. Über den Sprachumschalter wechselst du zwischen den Eingaben. Die Anzeige folgt der Oberflächensprache; fehlt eine Übersetzung, wird der Ausgangstext verwendet.
+
+Informationen zur SSO-Verknüpfung und zum lokalen Passwort findest du unter [Anmeldung und Account](../account.md).

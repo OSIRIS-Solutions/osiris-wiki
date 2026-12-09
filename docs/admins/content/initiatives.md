@@ -7,7 +7,7 @@ title: Initiativen konfigurieren
 <!-- md:version 3.0.0 -->
 <!-- md:feature -->
 
-Diese Anleitung gilt ab **OSIRIS 3.0.0**, zunächst als Beta. „Initiativen“ kann in eurem Institut beispielsweise „Missionen“ oder „Arbeitsgruppen“ heißen. Die [Einordnung gegenüber Forschungsbereichen und Organisationseinheiten](../../topics/organizational-structure.md) erklärt die fachlichen Unterschiede. Die [Nutzeranleitung](../../users/initiatives/index.md) beschreibt die tägliche Arbeit.
+Diese Anleitung gilt ab **OSIRIS 3.0.0**. „Initiativen“ kann in eurem Institut beispielsweise „Missionen“ oder „Arbeitsgruppen“ heißen. Die [Einordnung gegenüber Forschungsbereichen und Organisationseinheiten](../../topics/organizational-structure.md) erklärt die fachlichen Unterschiede. Die [Nutzeranleitung](../../users/initiatives/index.md) beschreibt die tägliche Arbeit.
 
 ## 1. Aktivieren und Bezeichnungen anpassen
 

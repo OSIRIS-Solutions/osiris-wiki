@@ -37,3 +37,8 @@ docker-compose -f docker-compose.prod.yml up -d
 ```
 
 Danach könnt ihr OSIRIS im Browser unter `http://localhost:8080` erreichen (oder unter der Adresse des Servers, auf dem Docker läuft).
+
+
+## PHP-cURL im Container prüfen
+
+Auch im PHP-Container muss die PHP-Erweiterung **cURL** verfügbar sein. Eine Installation auf dem Host allein genügt nicht. Führe im laufenden PHP-Container `php --ri curl` aus; die Ausgabe muss `cURL support => enabled` enthalten. Bei eigenen Images gehört die Erweiterung in den Image-Build. Wenn CLI und Webserver unterschiedliche PHP-Konfigurationen verwenden, prüfe zusätzlich die [Webserver-Umgebung](../troubleshooting.md#php-curl-fehlt).

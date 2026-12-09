@@ -32,7 +32,6 @@ GET /portfolio/persons?apikey=YOUR_PORTFOLIO_API_KEY
       "displayname": "Alex Example",
       "academic_title": "Dr.",
       "position": "Researcher",
-      "position_de": "Forschende",
       "is_active": true
     }
   ]
@@ -47,13 +46,13 @@ The example uses illustrative values. Optional stored or rendered fields may be 
 |---|---|
 | `id` | Person MongoDB ObjectID as string. |
 | `displayname, academic_title` | Stored display name and academic title. |
-| `position, position_de` | Stored bilingual position text. |
+| `position` | Position als Text in der angefragten Sprache oder mit `lang=all` als gespeichertes Sprachobjekt. `position_de` wird von dieser Liste nicht projiziert. |
 | `depts` | Legacy stored department references, if present; not resolved from current unit memberships. |
 | `is_active` | Stored active flag, if present. |
 
 #### Response Behavior
 
-Persons with `hide=true` are excluded; inactive persons remain included. Rows are sorted by `last` ascending. This list does not include contact details or image URLs.
+Personen mit `hide=true` oder `is_functional=true` sind ausgeschlossen; inaktive Personen bleiben enthalten. Die Sortierung erfolgt aufsteigend nach `last`. Kontaktdaten und Bild-URLs sind nicht Teil dieser Liste.
 
 #### Related Endpoints
 
@@ -66,3 +65,9 @@ Persons with `hide=true` are excluded; inactive persons remain included. Rows ar
 - [Person Publications](persons/publications.md)
 - [Person Spectrum](persons/spectrum.md)
 - [Person Teaching](persons/teaching.md)
+
+#### Sprachwerte und Funktionsaccounts
+
+<!-- md:version 3.0.0 -->
+
+`lang` wählt die Inhaltssprache für `position`; `lang=all` erhält vorhandene Sprachobjekte. Siehe [lokalisierte API-Felder](../localization.md). Funktionsaccounts können hier nicht über `include_functional` eingeblendet werden. Sie fehlen auch im Portfolio-Suchindex, in Personenbildern und Teamlisten sowie bei den entsprechend gefilterten Personenzahlen. Ein eigenes Portfolio-Profil und die personenbezogenen Beziehungsendpunkte liefern für sie `404` mit `Person not found`.

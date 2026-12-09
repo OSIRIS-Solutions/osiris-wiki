@@ -62,3 +62,9 @@ GET /api/search/persons?apikey=YOUR_API_KEY&json=%7B%22last%22%3A%7B%22%24regex%
 ```
 
 Unlike [the person list](../persons.md), this route does not add a default `username != null` filter or special handling for current unit memberships and `is_active`.
+
+#### Funktionsaccounts
+
+<!-- md:version 3.0.0 -->
+
+Zusätzlich zu den Suchfiltern gilt immer `is_functional != true`, auch bei Aggregationen. Anders als bei `/api/users` gibt es hier keine Ausnahme über `include_functional=true`.
