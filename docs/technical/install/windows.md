@@ -26,6 +26,18 @@ Vielen Dank **Robin Lange** vom IWH, der uns folgende Installationsanleitung fü
 
 
 
+## PHP-cURL aktivieren
+
+OSIRIS benötigt die PHP-Erweiterung **cURL** für externe HTTP-Anfragen. Prüfe nach der XAMPP-Installation in der für Apache verwendeten `php.ini`, ob die folgende Zeile aktiv ist. Entferne gegebenenfalls das führende Semikolon:
+
+```ini
+extension=curl
+```
+
+Starte Apache anschließend im XAMPP Control Panel neu. Das Kommandozeilenprogramm `curl.exe` ersetzt die PHP-Erweiterung nicht. Prüfe die Verfügbarkeit im Browser wie unter [PHP-cURL fehlt](../troubleshooting.md#php-curl-fehlt) beschrieben.
+
+Weitere Informationen: [PHP-Erweiterungen unter Windows aktivieren](https://www.php.net/manual/de/install.pecl.windows.php).
+
 ## Anleitung
 
 

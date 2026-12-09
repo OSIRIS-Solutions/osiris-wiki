@@ -1,5 +1,7 @@
 ---
 status: false
+tags:
+  - Personen
 ---
 
 # Personen in OSIRIS
@@ -42,4 +44,18 @@ Die erweiterte Personensuche mit zwei Suchkriterien
 
 ## Export
 
-Du kannst dir eine Liste des Kollegiums im Excel-Format exportieren lassen, indem du auf den **Excel** Button rechts neben dem Schlagwörter-Button gehst. Die zu exportierende Liste kannst du mithilfe der rechts verfügbaren Filter reduzieren. 
+Du kannst dir eine Liste des Kollegiums im Excel-Format exportieren lassen, indem du auf den **Excel** Button rechts neben dem Schlagwörter-Button gehst. Die zu exportierende Liste kannst du mithilfe der rechts verfügbaren Filter reduzieren.
+
+## Ansicht beibehalten und Filter zurücksetzen
+
+<!-- md:version 3.0.0 -->
+
+Die Personenübersicht merkt sich Suche, Filter, Sortierung, Seitengröße und aktuelle Tabellenseite innerhalb deines Browser-Tabs. Wenn du aus einem Profil zurückkehrst oder die Seite neu lädst, wird diese Ansicht wiederhergestellt. Öffnest du einen Link mit vorgegebenen Filtern, haben diese Vorrang.
+
+Über **Filter zurücksetzen** neben der Suche entfernst du die aktiven Filter gemeinsam. Der Button erscheint, sobald Filter gesetzt sind. Profilbilder werden als kleine Vorschaubilder bei Bedarf geladen.
+
+## Funktionsaccounts anzeigen
+
+<!-- md:version 3.0.0 -->
+
+Technische Konten und gemeinsam genutzte Gruppenaccounts sind standardmäßig ausgeblendet. Mit **Funktionsaccounts anzeigen** blendest du sie in der Tabelle ein. Ein Badge kennzeichnet diese Konten in der Übersicht und im Profil. Ihre vorhandenen Inhalte und Zuordnungen bleiben im Profil sichtbar.

@@ -39,7 +39,7 @@ Most routes use the Portfolio `rest` helper:
 
 | Field | Meaning |
 |---|---|
-| `status` | Application status code in the JSON body, not necessarily the HTTP response status. |
+| `status` | Anwendungsstatus im JSON; der gemeinsame Portfolio-Antworthelfer setzt auch den HTTP-Status. |
 | `count` | List row count before pagination, top-level field count for many detail objects, or an explicitly supplied endpoint-specific count. |
 | `data` | A list or a detail/grouped object, depending on the endpoint. |
 
@@ -59,20 +59,22 @@ Rendered `html`, `print`, `icon`, image, and logo fields can contain HTML. Portf
 
 ## Pagination
 
-List endpoints use the shared `limit` and `offset` parameters:
+Listenendpunkte verwenden normalerweise `limit` und `offset`:
 
-| Parameter | Type | Behavior |
+| Parameter | Typ | Verhalten |
 |---|---|---|
-| `limit` | integer | Maximum returned rows; a positive value enables slicing when the calculated/supplied count is positive. Non-positive values disable it. |
-| `offset` | integer | Number of rows to skip with `limit`. Defaults to `0`; negative values become `0`. |
+| `limit` | integer | Maximale Zeilenzahl; ohne positiven Wert wird keine Obergrenze angewendet. |
+| `offset` | integer | Übersprungene Zeilen, auch ohne `limit`; Standard `0`, negative Werte werden zu `0`. |
 
 ```http
 GET /portfolio/persons?apikey=YOUR_PORTFOLIO_API_KEY&limit=20&offset=40
 ```
 
-When slicing occurs, the response adds integer `limit` and `offset` fields. `count` keeps the pre-pagination value. Slicing also applies when `count <= limit`; an offset at or beyond the end returns an empty array. Empty lists with `count: 0` omit pagination metadata. Offset alone has no effect.
+Die gemeinsame Paginierung schneidet nur echte Listen bei erfolgreichen Antworten zu. Wenn `limit` oder `offset` positiv ist, erscheinen beide Werte in der Antwort, auch bei leeren Listen. `count` behält die Zahl vor dem Zuschneiden. Detailobjekte und verschachtelte Listen werden nicht zugeschnitten.
 
-**Use pagination only for list responses.** The helper does not distinguish a PHP list from an associative PHP array. Supplying `limit` to an array-backed detail/grouped object can remove object fields or entire groups instead of paginating nested rows. BSON document objects may instead be left unsliced. Omit both parameters for settings, detail profiles, counters, the search index, country summaries, and cooperation matrices. Pagination is not applied independently to nested arrays.
+<!-- md:version 3.0.0 -->
+
+[Gebündelte Aktivitätsdetails](activities.md#gebundelte-aktivitatsdetails) verwenden stattdessen einen Cursor: `after`, `has_more`, `next_cursor`, Standardlimit `100`, maximal `500`. Dort zählt `count` nur die aktuelle Seite und `offset` bleibt wirkungslos.
 
 ## Visibility and Features
 
@@ -116,9 +118,9 @@ URL-encode path identifiers and query values. The path patterns accept one segme
 | `403` | `PermissionDenied` | Missing/incorrect configured Portfolio key. |
 | `404` | `DataNotFound` | Missing/inaccessible record or disabled feature. |
 
-Check the JSON `status` and validate that the response is JSON. The helpers do not set HTTP status codes; local missing-record responses used HTTP 200 with body `status: 404`. Invalid ObjectIDs or unresolved references can also cause non-JSON errors. Some handlers lack an explicit missing-record check; those exceptions are documented individually.
+Der gemeinsame Portfolio-Antworthelfer setzt den HTTP-Status passend zum JSON-Status. Für andere Antworthelfer ist das separat zu prüfen. Clients sollten zusätzlich den JSON-Status prüfen; ungültige ObjectIDs oder nicht aufgelöste Referenzen können ungefangene Fehler auslösen.
 
-The Portfolio helper sets `Access-Control-Allow-Origin: *` and allows GET. Its allowed-header list does not include `X-API-Key`, and these routes do not provide an OPTIONS handler, so cross-origin browser header authentication may require CORS configuration. Query-key requests do not require that header.
+Der gemeinsame Portfolio-Antworthelfer erlaubt `Access-Control-Allow-Origin: *`, GET und inzwischen auch `X-API-Key` im CORS-Header. Der neue Sammelendpunkt für Aktivitätsdetails setzt eigene Header und führt `X-API-Key` dort nicht auf. Ein OPTIONS-Handler wird durch diese Routen nicht bereitgestellt; browserseitige Header-Authentifizierung über andere Origins muss deshalb gesondert geprüft werden.
 
 ## Endpoint Reference
 
@@ -134,3 +136,13 @@ The active GET endpoints in `routes/api/portfolio.php` are documented in the pag
 - [Search index](search-index.md) and [collaborators map](collaborators-map.md)
 
 Examples are illustrative and full stored objects may be abbreviated. Response schemas were compared with local GET responses. Non-empty events, images, research/teaching sections, infrastructure activity rows, and spectra could not be verified with the available local data; their fields are documented from the route/helper code. No automated API tests were added.
+
+## Sprachwerte und Funktionsaccounts
+
+<!-- md:version 3.0.0 -->
+
+Für die ausdrücklich umgestellten Felder unterstützt `lang` einen Sprachcode oder `all`. Umfang und Ausnahmen stehen unter [lokalisierte API-Felder](../localization.md).
+
+Funktionsaccounts (`is_functional=true`) werden aus Personenlisten, Teams, Personenbildern und Suchindex-Personen ausgeschlossen; ihr Portfolio-Profil und personenbezogene Beziehungsendpunkte sind nicht abrufbar. Gespeicherte Autorenangaben in Aktivitäten bleiben davon unabhängig erhalten. Siehe [Personen](persons.md) und [Aktivitätsdetails](activities/profile.md).
+
+Für News gelten die [getrennten Freigaben von Original und Kanälen](news.md#original-und-kanale).

@@ -60,8 +60,12 @@ nav:
     - admins/index.md
     - System: 
       - admins/settings/general.md
+      - admins/settings/languages.md
       - admins/settings/functions.md
       - admins/settings/announcements.md
+      - admins/settings/news.md
+      - admins/settings/resource-hub.md
+      - admins/settings/documents.md
       - admins/settings/email.md
       - admins/settings/portfolio_settings.md
     - Darstellung & Branding:
@@ -79,9 +83,12 @@ nav:
       - admins/user_roles/create_new_user.md
     - Datenmodell & Inhalte:
       - admins/content/index.md
+      - admins/content/forms.md
       - admins/content/activities.md
       - admins/content/projects.md
       - admins/content/initiatives.md
+      - admins/content/events.md
+      - admins/content/deadlines.md
       - admins/content/infrastructures.md
       - admins/content/journals.md
     - Benutzerdefinierte Daten:
@@ -122,6 +129,10 @@ nav:
       - users/content/drafts.md
       - users/content/keywords.md
       - users/content/expanded_functions.md
+    - users/account.md
+    - users/news.md
+    - users/resource-hub.md
+    - users/documents.md
     - users/advanced-search.md
     - users/issues.md
     - users/topics.md
@@ -132,6 +143,7 @@ nav:
       - users/initiatives/statistics.md
     - users/workflows.md
     - users/events.md
+    - users/deadlines.md
     - Organisationseinheiten:
       - users/units/index.md
       - users/units/new_unit.md
@@ -165,6 +177,7 @@ nav:
       - users/reporting/quarterly-reporting.md  
   - API:
     - api/overview.md
+    - api/localization.md
     - OSIRIS API:
       - api/index.md
       - api/initiatives.md

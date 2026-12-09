@@ -1,5 +1,7 @@
 ---
 status: false
+tags:
+  - Organisationseinheiten
 ---
 
 # Bearbeiten von Einheiten
@@ -51,3 +53,11 @@ Du kannst deinen Forschungsinteressen einen Untertitel und eine ausführliche Be
 ## Löschen
 
 Jede Person, die die Editor-Rechte für die Einheit hat, kann diese auch löschen. Hier sei darauf verwiesen, dass das Entfernen der Einheit nicht rückgängig gemacht werden kann und es zu bevorzugen ist die Einheit unter **Allgemein** zu inaktivieren.
+
+## Mehrsprachige Angaben
+
+<!-- md:version 3.0.0 -->
+
+Name und Beschreibung der Einheit sowie Titel, Untertitel und Beschreibung ihrer Forschungsangaben können mehrsprachig gepflegt werden. Mit dem Sprachumschalter wechselst du zwischen den Eingaben. Bei mehrsprachigen Pflichtfeldern ist die englische Ausgangssprache erforderlich; zusätzliche Übersetzungen sind optional. In der Anzeige wird die gewählte Sprache verwendet, sofern eine Übersetzung vorliegt; andernfalls erscheint der Ausgangstext.
+
+Längere Beschreibungen werden zunächst als Vorschau angezeigt. Über **Mehr anzeigen** öffnest du den vollständigen Text; **Weniger anzeigen** klappt ihn wieder ein.

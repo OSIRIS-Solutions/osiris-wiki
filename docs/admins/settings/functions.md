@@ -56,7 +56,7 @@ Hier findest du eine Auflistung aller zur Verfügung stehenden Funktionen:
 ## Importe & Externe Funktionen
 
 ??? note "Importe"
-     Hier kannst du den Import von Nutzerdaten aus Google Scholar und/oder OpenAlex erlauben.
+     Hier kannst du den Import über OpenAlex erlauben. Der Google-Scholar-Import ist deaktiviert, weil Google automatisierte Abrufe blockiert. Gespeicherte Google-Scholar-IDs und Links auf die externen Profile bleiben erhalten.
 
 ## Profile & Gäste
 
@@ -74,4 +74,4 @@ Hier findest du eine Auflistung aller zur Verfügung stehenden Funktionen:
 
 <!-- md:version 3.0.0 -->
 
-Ab OSIRIS **3.0.0** (Beta) kannst du hier Initiativen aktivieren. Das Institut kann sie über die Sprachverwaltung beispielsweise „Missionen“ oder „Arbeitsgruppen“ nennen. Objectives sind eine optionale Untergliederung ohne eigenen Funktionsschalter. Formular und Zuordnungsfelder richtest du anschließend unter [Initiativen konfigurieren](../content/initiatives.md) ein; prüfe außerdem die Rechte der vorgesehenen Rollen.
+Hier kannst du Initiativen aktivieren. Das Institut kann sie über die Sprachverwaltung beispielsweise „Missionen“ oder „Arbeitsgruppen“ nennen. Objectives sind eine optionale Untergliederung ohne eigenen Funktionsschalter. Formular und Zuordnungsfelder richtest du anschließend unter [Initiativen konfigurieren](../content/initiatives.md) ein; prüfe außerdem die Rechte der vorgesehenen Rollen.

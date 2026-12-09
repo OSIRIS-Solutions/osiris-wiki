@@ -14,13 +14,13 @@ Hier kannst du die Funktion **Events** deaktivieren, wenn du sie nicht nutzen m�
 
 Unter dem Unterpunkt **Aktivitäten** kannst du den Rollen das Recht **Events erstellen und verwalten** zuordnen, sodass bestimmte Personen Events in OSIRIS erstellen können. 
 
-Weitere Erklärungen zu Events findest du [hier](/users/events/).
+Weitere Erklärungen zu Events findest du [hier](/users/events/). Die [Formular-Konfiguration](../content/events.md) beschreibt die Datenfelder und Darstellung.
 
 ## Berechtigung für Event-Einladungen
 
 <!-- md:version 3.0.0 -->
 
-Ab OSIRIS **3.0.0** (Beta) können berechtigte Personen Einladungen über die OSIRIS-Inbox verschicken. Vergib dazu in der [Rollen- und Rechteverwaltung](../user_roles/roles_rights.md) im Bereich **Aktivitäten, Journale und Events** das Recht **Personen zu Events einladen** (`conferences.invite`) an die gewünschten Rollen.
+Berechtigte Personen können Einladungen über die OSIRIS-Inbox verschicken. Vergib dazu in der [Rollen- und Rechteverwaltung](../user_roles/roles_rights.md) im Bereich **Aktivitäten, Journale und Events** das Recht **Personen zu Events einladen** (`conferences.invite`) an die gewünschten Rollen.
 
 Die Event-Funktion muss aktiviert sein. Das Einladungsrecht ist unabhängig von `conferences.edit` und `conferences.delete`: Ein Event erstellen oder bearbeiten zu dürfen, reicht für das Versenden von Einladungen nicht aus. Auch wer ein Event angelegt hat, benötigt das Einladungsrecht. Berechtigte Personen können zu bestehenden Events einladen, ohne diese bearbeiten zu müssen.
 

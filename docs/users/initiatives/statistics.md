@@ -6,7 +6,7 @@ title: Statistik und Exporte
 
 <!-- md:version 3.0.0 -->
 
-Diese Anleitung gilt ab **OSIRIS 3.0.0** (Beta). Für die Statistik benötigst du Zugang zu den Initiativen. Die sichtbaren Ergebnisse hängen zusätzlich von deinen Rechten für die verknüpften Inhalte ab.
+Diese Anleitung gilt ab **OSIRIS 3.0.0**. Für die Statistik benötigst du Zugang zu den Initiativen. Die sichtbaren Ergebnisse hängen zusätzlich von deinen Rechten für die verknüpften Inhalte ab.
 
 ## Inhalte finden
 

@@ -76,3 +76,18 @@ Dein Teilprojekt markiert als Abzweigung des übergeordneten charity projects
 ///
 
 Das Teilprojekt wird zukünftig auf der Projekt-Seite gelistet, sowie das übergeordnete Projekt auf der Teilprojekt-Seite gezeigt wird.
+
+## Frühere Antragsphasen korrigieren
+
+<!-- md:version 3.0.0 -->
+
+Mit dem zusätzlichen Recht **Frühere Antragsphasen korrigieren** kannst du bereits durchlaufene Phasen berichtigen, beispielsweise bei importierten Altdaten. Zusätzlich brauchst du das normale Bearbeitungsrecht für den jeweiligen Antrag.
+
+1. Öffne den Antrag und wähle **Frühere Phase bearbeiten**.
+2. Wähle die zu korrigierende Phase.
+3. Berichtige die Angaben und speichere sie.
+
+Der aktuelle Status bleibt erhalten. Bei der Korrektur beantragter Angaben bleibt auch die bewilligte Laufzeit erhalten; die Korrektur löst keinen neuen Statuswechsel aus. In der Historie wird die bearbeitete Phase vermerkt.
+
+!!! note "Gemeinsame Angaben"
+    Felder wie Titel und Personen werden gemeinsam für den Antrag verwendet. Änderungen daran sind keine getrennte historische Fassung.

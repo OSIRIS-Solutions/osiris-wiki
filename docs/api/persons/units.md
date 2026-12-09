@@ -54,3 +54,9 @@ GET /api/user-units/alex.example?apikey=YOUR_API_KEY
 `data` is an object and `count` is `1`, also for an empty membership list. The stored list is reversed before deduplicating by unit ID; the last stored membership for each unit wins. The route does not sort by date or exclude future memberships. `in_past` only checks the end date.
 
 Unknown persons return `status: 404`, `error: DataNotFound`, and a translated `User not found` message. `limit`, `offset`, and `columns[]` are not supported.
+
+#### Sprachwerte
+
+<!-- md:version 3.0.0 -->
+
+`lang` wählt die Inhaltssprache für `units[].name`; `lang=all` erhält vorhandene Sprachobjekte. Der Ersatztext `Unit not found` bleibt ein einfacher Text. Siehe [lokalisierte API-Felder](../localization.md).
