@@ -2,6 +2,18 @@
 
 Forschungsbereiche, Organisationseinheiten und Initiativen beantworten unterschiedliche Fragen: **Zu welchem Thema forschen wir? Wie ist unser Institut aufgebaut? Und welche gemeinsamen Vorhaben verfolgen wir?** Die drei Strukturen können nebeneinander verwendet werden.
 
+## Welches Modell passt zu eurem Institut?
+
+Was bedeutet „Forschungsbereich“ bei euch? Sind einem Forschungsbereich Arbeitsgruppen fest untergeordnet? Oder beschreibt er ein Thema, an dem mehrere Gruppen oder einzelne Personen arbeiten?
+
+[![Drei Organisationsmodelle mit je zwölf Personen. Graue Linien zeigen die Hierarchie, Türkis steht für Klima, Orange für Biodiversität.](../assets/images/organisation-de.svg)](../assets/images/organisation-de.svg)
+
+- **A – Hierarchie.** Eure Forschungsbereiche übernehmen die Funktion von Abteilungen. Legt sie und die zugehörigen Arbeitsgruppen als **Organisationseinheiten** an. So müsst ihr dieselbe Struktur nur einmal pflegen.
+- **B – Matrixorganisation.** Die Spalten zeigen, zu welcher Abteilung die Arbeitsgruppen gehören. Die Zeilen zeigen, welche Gruppen über Abteilungsgrenzen hinweg am selben Thema arbeiten. AG 1 und AG 3 forschen zum Klima, AG 2 und AG 4 zur Biodiversität. In OSIRIS legt ihr Abteilungen und Arbeitsgruppen als **Organisationseinheiten** an und verknüpft jede Arbeitsgruppe mit einem oder mehreren **Forschungsbereichen**.
+- **C – Themenorientierung.** Ihr ordnet Personen direkt einem oder mehreren Themen zu. Wenn ihr keine festen Gruppen abbilden möchtet, genügen **Forschungsbereiche**.
+
+**Initiativen** könnt ihr in allen drei Modellen ergänzen, etwa wenn mehrere Forschende gemeinsam einen regionalen Klimaatlas erstellen und ihr die Ergebnisse dieses Vorhabens dokumentieren möchtet.
+
 !!! info "Initiativen ab Version 3.0.0"
     Initiativen und ihre optionalen Objectives stehen ab OSIRIS **3.0.0** zur Verfügung. In der Beta können Darstellung und Bedienung noch angepasst werden. Forschungsbereiche und Organisationseinheiten gibt es bereits in früheren Versionen.
 
@@ -9,7 +21,7 @@ Forschungsbereiche, Organisationseinheiten und Initiativen beantworten unterschi
 
 Forschungsbereiche (`topics`, auf Englisch häufig *Research areas*) beschreiben die Themen, zu denen ein Institut arbeitet. Sie liegen quer zur Organisationsstruktur: Personen aus mehreren Abteilungen können demselben Forschungsbereich angehören. Ein Inhalt kann mehrere Forschungsbereiche haben.
 
-Die Zuordnung wird ausdrücklich gepflegt, etwa an Personen, Aktivitäten oder Projekten. Sie folgt nicht automatisch aus einer Mitgliedschaft in einer Organisationseinheit oder Initiative.
+Die Zuordnung wird ausdrücklich gepflegt, etwa an Organisationseinheiten, Personen, Aktivitäten oder Projekten. Sie folgt nicht automatisch aus einer Mitgliedschaft in einer Organisationseinheit oder Initiative.
 
 **Beispiel:** Zwei Abteilungen arbeiten zu „Klimawandel“. Der Forschungsbereich verbindet ihre Personen und Ergebnisse unabhängig von der organisatorischen Zuordnung.
 

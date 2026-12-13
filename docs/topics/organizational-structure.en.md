@@ -2,6 +2,18 @@
 
 Research areas, organisational units and initiatives answer different questions: **What do we research? How is our institute organised? And which shared endeavours do we pursue?** The three structures can be used alongside each other.
 
+## Which model fits your institute?
+
+What does “research area” mean at your institute? Do research groups report to a research area, or does it describe a theme that several groups or individual researchers work on?
+
+[![Three models with twelve people each. Grey lines show the hierarchy, teal represents climate and orange represents biodiversity.](../assets/images/organisation-en.svg)](../assets/images/organisation-en.svg)
+
+- **A – Hierarchy.** Your research areas serve as departments. Set them and their research groups up as **organisational units** so you only maintain the hierarchy once.
+- **B – Matrix organisation.** The columns show which department each group belongs to. The rows show which groups work on the same research theme across departments. Groups 1 and 3 study climate, while groups 2 and 4 study biodiversity. In OSIRIS, set up departments and groups as **organisational units** and link each group to one or more **research areas**.
+- **C – Research themes.** You link people directly to one or more themes. If you have no fixed groups to represent, **research areas** are sufficient.
+
+You can add **initiatives** to any of these models, for example to document the results of a joint effort to create a regional climate atlas.
+
 !!! info "Initiatives available from version 3.0.0"
     Initiatives and their optional objectives are available from OSIRIS **3.0.0**. Their appearance and interaction may still change during the beta. Research areas and organisational units are also available in earlier versions.
 
@@ -9,7 +21,7 @@ Research areas, organisational units and initiatives answer different questions:
 
 Research areas (`topics`) describe an institute's research themes. They cut across its organisational structure: people from different departments can belong to the same research area. An item can have several research areas.
 
-Assignments are maintained explicitly, for example on people, activities or projects. They do not follow automatically from membership of an organisational unit or initiative.
+Assignments are maintained explicitly, for example on organisational units, people, activities or projects. They do not follow automatically from membership of an organisational unit or initiative.
 
 **Example:** Two departments work on “Climate change”. A research area connects their people and results regardless of organisational affiliation.
 
