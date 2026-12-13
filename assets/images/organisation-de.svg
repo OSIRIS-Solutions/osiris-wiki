@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1200 526">
+  <!-- Generator: Adobe Illustrator 31.0.1, SVG Export Plug-In . SVG Version: 2.1.5 Build 8)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3, .st4, .st5, .st6, .st7 {
+        fill: #20354a;
+      }
+
+      .st1, .st2 {
+        font-size: 17px;
+      }
+
+      .st1, .st2, .st3, .st8, .st4, .st7 {
+        isolation: isolate;
+      }
+
+      .st1, .st2, .st3, .st4, .st7 {
+        font-family: TikTokSans-Bold, 'TikTok Sans';
+        font-weight: 700;
+      }
+
+      .st9 {
+        fill: #f8fafc;
+        stroke: #b1bdc8;
+      }
+
+      .st2 {
+        letter-spacing: 0em;
+      }
+
+      .st3 {
+        font-size: 25px;
+      }
+
+      .st10 {
+        fill: #edf2f6;
+      }
+
+      .st11 {
+        stroke: #008083;
+      }
+
+      .st11, .st5, .st12, .st6 {
+        stroke-width: 2px;
+      }
+
+      .st11, .st13 {
+        fill: #008083;
+      }
+
+      .st11, .st12 {
+        fill-opacity: .2;
+      }
+
+      .st14 {
+        fill: none;
+        stroke-width: 2.5px;
+      }
+
+      .st14, .st6 {
+        stroke: #8191a1;
+      }
+
+      .st15 {
+        fill: #f3f6f9;
+        stroke: #9eacba;
+      }
+
+      .st4 {
+        font-size: 18px;
+      }
+
+      .st5 {
+        stroke: #d7dfe6;
+      }
+
+      .st16 {
+        fill: #fff;
+      }
+
+      .st12 {
+        stroke: #f78104;
+      }
+
+      .st12, .st17 {
+        fill: #f78104;
+      }
+
+      .st7 {
+        font-size: 21px;
+      }
+    </style>
+  </defs>
+  <rect class="st16" y="0" width="1200" height="526" rx="18" ry="18"/>
+  <g id="model-A">
+    <g class="st8">
+      <text class="st3" transform="translate(123.9 40)"><tspan x="0" y="0">A Hierarchie</tspan></text>
+    </g>
+    <path class="st14" d="M200,100v16M108,132v-16h184v16M108,166v16M292,166v16M62,198v-16h92v16M246,198v-16h92v16"/>
+    <rect class="st15" x="115" y="66" width="170" height="34" rx="7" ry="7"/>
+    <g class="st8">
+      <text class="st1" transform="translate(169.6 89)"><tspan x="0" y="0">Institut</tspan></text>
+    </g>
+    <rect class="st15" x="19" y="132" width="178" height="34" rx="7" ry="7"/>
+    <g class="st8">
+      <text class="st2" transform="translate(25.7 155)"><tspan x="0" y="0">Forschungsbereich 1</tspan></text>
+    </g>
+    <rect class="st15" x="203" y="132" width="178" height="34" rx="7" ry="7"/>
+    <g class="st8">
+      <text class="st2" transform="translate(208.4 155)"><tspan x="0" y="0">Forschungsbereich 2</tspan></text>
+    </g>
+    <rect class="st15" x="25" y="198" width="74" height="34" rx="7" ry="7"/>
+    <g class="st8">
+      <text class="st1" transform="translate(43 221)"><tspan x="0" y="0">AG 1</tspan></text>
+    </g>
+    <path class="st6" d="M62,232v11"/>
+    <rect class="st9" x="25" y="243" width="74" height="158" rx="10" ry="10"/>
+    <rect class="st15" x="117" y="198" width="74" height="34" rx="7" ry="7"/>
+    <g class="st8">
+      <text class="st1" transform="translate(135.6 221)"><tspan x="0" y="0">AG 2</tspan></text>
+    </g>
+    <path class="st6" d="M154,232v11"/>
+    <rect class="st9" x="117" y="243" width="74" height="158" rx="10" ry="10"/>
+    <rect class="st15" x="209" y="198" width="74" height="34" rx="7" ry="7"/>
+    <g class="st8">
+      <text class="st1" transform="translate(225.7 221)"><tspan x="0" y="0">AG 3</tspan></text>
+    </g>
+    <path class="st6" d="M246,232v11"/>
+    <rect class="st9" x="209" y="243" width="74" height="158" rx="10" ry="10"/>
+    <rect class="st15" x="301" y="198" width="74" height="34" rx="7" ry="7"/>
+    <g class="st8">
+      <text class="st1" transform="translate(317.3 221)"><tspan x="0" y="0">AG 4</tspan></text>
+    </g>
+    <path class="st6" d="M338,232v11"/>
+    <rect class="st9" x="301" y="243" width="74" height="158" rx="10" ry="10"/>
+    <g>
+      <circle class="st0" cx="62" cy="266" r="7"/>
+      <path class="st0" d="M49,288v-4q0-8,13-8t13,8v4H49Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="154" cy="266" r="7"/>
+      <path class="st0" d="M141,288v-4q0-8,13-8t13,8v4H141Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="246" cy="266" r="7"/>
+      <path class="st0" d="M233,288v-4q0-8,13-8t13,8v4H233Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="338" cy="266" r="7"/>
+      <path class="st0" d="M325,288v-4q0-8,13-8t13,8v4H325Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="62" cy="313" r="7"/>
+      <path class="st0" d="M49,335v-4q0-8,13-8t13,8v4H49Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="154" cy="313" r="7"/>
+      <path class="st0" d="M141,335v-4q0-8,13-8t13,8v4H141Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="246" cy="313" r="7"/>
+      <path class="st0" d="M233,335v-4q0-8,13-8t13,8v4H233Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="338" cy="313" r="7"/>
+      <path class="st0" d="M325,335v-4q0-8,13-8t13,8v4H325Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="62" cy="360" r="7"/>
+      <path class="st0" d="M49,382v-4q0-8,13-8t13,8v4H49Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="154" cy="360" r="7"/>
+      <path class="st0" d="M141,382v-4q0-8,13-8t13,8v4H141Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="246" cy="360" r="7"/>
+      <path class="st0" d="M233,382v-4q0-8,13-8t13,8v4H233Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="338" cy="360" r="7"/>
+      <path class="st0" d="M325,382v-4q0-8,13-8t13,8v4H325Z"/>
+    </g>
+    <rect class="st10" x="14" y="448" width="372" height="66" rx="10" ry="10"/>
+    <g class="st8">
+      <text class="st7" transform="translate(78.8 489)"><tspan x="0" y="0">Organisationseinheiten</tspan></text>
+    </g>
+  </g>
+  <g id="model-B">
+    <path class="st5" d="M400,22v482"/>
+    <g class="st8">
+      <text class="st3" transform="translate(470.3 40)"><tspan x="0" y="0">B Matrixorganisation</tspan></text>
+    </g>
+    <path class="st14" d="M600,100v16M508,132v-16h184v16M508,166v32M508,276v39M692,166v149"/>
+    <rect class="st15" x="515" y="66" width="170" height="34" rx="7" ry="7"/>
+    <g class="st8">
+      <text class="st1" transform="translate(569.6 89)"><tspan x="0" y="0">Institut</tspan></text>
+    </g>
+    <rect class="st15" x="419" y="132" width="178" height="34" rx="7" ry="7"/>
+    <g class="st8">
+      <text class="st1" transform="translate(460.6 155)"><tspan x="0" y="0">Abteilung 1</tspan></text>
+    </g>
+    <rect class="st15" x="603" y="132" width="178" height="34" rx="7" ry="7"/>
+    <g class="st8">
+      <text class="st1" transform="translate(643.3 155)"><tspan x="0" y="0">Abteilung 2</tspan></text>
+    </g>
+    <rect class="st9" x="425" y="194" width="172" height="84" rx="10" ry="10"/>
+    <rect class="st9" x="425" y="306.7" width="172" height="84.6" rx="10" ry="10"/>
+    <g class="st8">
+      <text class="st1" transform="translate(492 217)"><tspan x="0" y="0">AG 1</tspan></text>
+    </g>
+    <g class="st8">
+      <text class="st1" transform="translate(490.8 329.1)"><tspan x="0" y="0">AG 2</tspan></text>
+    </g>
+    <circle class="st13" cx="451" cy="425" r="8"/>
+    <g class="st8">
+      <text class="st4" transform="translate(464.5 431)"><tspan x="0" y="0">Klima</tspan></text>
+    </g>
+    <circle class="st17" cx="609" cy="425" r="8"/>
+    <g class="st8">
+      <text class="st4" transform="translate(627.5 431)"><tspan x="0" y="0">Biodiversität</tspan></text>
+    </g>
+    <g>
+      <circle class="st0" cx="462" cy="239" r="7"/>
+      <path class="st0" d="M449,261v-4q0-8,13-8t13,8v4H449Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="557.6" cy="239" r="7"/>
+      <path class="st0" d="M544.6,261v-4q0-8,13-8t13,8v4H544.6Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="511" cy="239" r="7"/>
+      <path class="st0" d="M498,261v-4q0-8,13-8t13,8v4H498Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="462" cy="350.7" r="7"/>
+      <path class="st0" d="M449,372.7v-4q0-8,13-8t13,8v4H449Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="511" cy="351.2" r="7"/>
+      <path class="st0" d="M498,373.2v-4q0-8,13-8t13,8v4H498Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="557.8" cy="351.2" r="7"/>
+      <path class="st0" d="M544.8,373.2v-4q0-8,13-8t13,8v4H544.8Z"/>
+    </g>
+    <rect class="st9" x="603.7" y="194" width="172" height="84" rx="10" ry="10"/>
+    <rect class="st9" x="603.7" y="306.7" width="172" height="84.6" rx="10" ry="10"/>
+    <g class="st8">
+      <text class="st1" transform="translate(669.4 217)"><tspan x="0" y="0">AG 3</tspan></text>
+    </g>
+    <g class="st8">
+      <text class="st1" transform="translate(669 329.1)"><tspan x="0" y="0">AG 4</tspan></text>
+    </g>
+    <g>
+      <circle class="st0" cx="640.7" cy="239" r="7"/>
+      <path class="st0" d="M627.7,261v-4q0-8,13-8t13,8v4H627.7Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="736.3" cy="239" r="7"/>
+      <path class="st0" d="M723.3,261v-4q0-8,13-8t13,8v4H723.3Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="689.7" cy="239" r="7"/>
+      <path class="st0" d="M676.7,261v-4q0-8,13-8t13,8v4H676.7Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="640.7" cy="350.7" r="7"/>
+      <path class="st0" d="M627.7,372.7v-4q0-8,13-8t13,8v4H627.7Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="689.7" cy="351.2" r="7"/>
+      <path class="st0" d="M676.7,373.2v-4q0-8,13-8t13,8v4H676.7Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="736.5" cy="351.2" r="7"/>
+      <path class="st0" d="M723.5,373.2v-4q0-8,13-8t13,8v4H723.5Z"/>
+    </g>
+    <rect class="st10" x="414" y="448" width="372" height="66" rx="10" ry="10"/>
+    <g class="st8">
+      <text class="st7" transform="translate(478.8 476)"><tspan x="0" y="0">Organisationseinheiten</tspan></text>
+    </g>
+    <g class="st8">
+      <text class="st7" transform="translate(485.2 501)"><tspan x="0" y="0">+ Forschungsbereiche</tspan></text>
+    </g>
+    <rect class="st11" x="412" y="186" width="374" height="102" rx="8" ry="8"/>
+    <rect class="st12" x="412" y="298" width="374" height="102" rx="8" ry="8"/>
+  </g>
+  <g id="model-C">
+    <path class="st5" d="M800,22v482"/>
+    <g class="st8">
+      <text class="st3" transform="translate(862.2 40)"><tspan x="0" y="0">C Themenorientierung</tspan></text>
+    </g>
+    <ellipse class="st11" cx="949" cy="209" rx="125" ry="144"/>
+    <circle class="st13" cx="851" cy="423" r="8"/>
+    <g class="st8">
+      <text class="st4" transform="translate(864.5 429)"><tspan x="0" y="0">Klima</tspan></text>
+    </g>
+    <ellipse class="st12" cx="1051" cy="255" rx="125" ry="144"/>
+    <circle class="st17" cx="1009" cy="423" r="8"/>
+    <g class="st8">
+      <text class="st4" transform="translate(1027.4829 429)"><tspan x="0" y="0">Biodiversität</tspan></text>
+    </g>
+    <g>
+      <circle class="st0" cx="909" cy="122" r="7"/>
+      <path class="st0" d="M896,144v-4q0-8,13-8t13,8v4H896Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="862" cy="193" r="7"/>
+      <path class="st0" d="M849,215v-4q0-8,13-8t13,8v4H849Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="899" cy="241" r="7"/>
+      <path class="st0" d="M886,263v-4q0-8,13-8t13,8v4H886Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="900" cy="299" r="7"/>
+      <path class="st0" d="M887,321v-4q0-8,13-8t13,8v4H887Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="992" cy="161" r="7"/>
+      <path class="st0" d="M979,183v-4q0-8,13-8t13,8v4H979Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="1033" cy="195" r="7"/>
+      <path class="st0" d="M1020,217v-4q0-8,13-8t13,8v4H1020Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="973" cy="239" r="7"/>
+      <path class="st0" d="M960,261v-4q0-8,13-8t13,8v4H960Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="1002" cy="285" r="7"/>
+      <path class="st0" d="M989,307v-4q0-8,13-8t13,8v4H989Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="1093" cy="157" r="7"/>
+      <path class="st0" d="M1080,179v-4q0-8,13-8t13,8v4H1080Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="1138" cy="220" r="7"/>
+      <path class="st0" d="M1125,242v-4q0-8,13-8t13,8v4H1125Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="1095" cy="274" r="7"/>
+      <path class="st0" d="M1082,296v-4q0-8,13-8t13,8v4H1082Z"/>
+    </g>
+    <g>
+      <circle class="st0" cx="1066" cy="341" r="7"/>
+      <path class="st0" d="M1053,363v-4q0-8,13-8t13,8v4H1053Z"/>
+    </g>
+    <rect class="st10" x="814" y="448" width="372" height="66" rx="10" ry="10"/>
+    <g class="st8">
+      <text class="st7" transform="translate(895 489)"><tspan x="0" y="0">Forschungsbereiche</tspan></text>
+    </g>
+  </g>
+</svg>
