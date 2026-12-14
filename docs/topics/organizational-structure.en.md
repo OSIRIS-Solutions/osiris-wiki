@@ -8,14 +8,11 @@ What does “research area” mean at your institute? Do research groups report 
 
 [![Three models with twelve people each. Grey lines show the hierarchy, teal represents climate and orange represents biodiversity.](../assets/images/organisation-en.svg)](../assets/images/organisation-en.svg)
 
-- **A – Hierarchy.** Your research areas serve as departments. Set them and their research groups up as **organisational units** so you only maintain the hierarchy once.
+- **A – Hierarchy.** Your research areas serve as departments or you have a classic departmental structure. Set them and their research groups up as **organisational units** so you only maintain the hierarchy once.
 - **B – Matrix organisation.** The columns show which department each group belongs to. The rows show which groups work on the same research theme across departments. Groups 1 and 3 study climate, while groups 2 and 4 study biodiversity. In OSIRIS, set up departments and groups as **organisational units** and link each group to one or more **research areas**.
 - **C – Research themes.** You link people directly to one or more themes. If you have no fixed groups to represent, **research areas** are sufficient.
 
-You can add **initiatives** to any of these models, for example to document the results of a joint effort to create a regional climate atlas.
-
-!!! info "Initiatives available from version 3.0.0"
-    Initiatives and their optional objectives are available from OSIRIS **3.0.0**. Their appearance and interaction may still change during the beta. Research areas and organisational units are also available in earlier versions.
+You can add **initiatives** to any of these models, for example to document the results of a joint effort to create a regional climate atlas. Initiatives and their optional objectives are available from OSIRIS **3.0.0**.
 
 ## 1. Research areas: themes across the organisation
 

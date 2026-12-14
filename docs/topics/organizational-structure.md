@@ -8,14 +8,11 @@ Was bedeutet „Forschungsbereich“ bei euch? Sind einem Forschungsbereich Arbe
 
 [![Drei Organisationsmodelle mit je zwölf Personen. Graue Linien zeigen die Hierarchie, Türkis steht für Klima, Orange für Biodiversität.](../assets/images/organisation-de.svg)](../assets/images/organisation-de.svg)
 
-- **A – Hierarchie.** Eure Forschungsbereiche übernehmen die Funktion von Abteilungen. Legt sie und die zugehörigen Arbeitsgruppen als **Organisationseinheiten** an. So müsst ihr dieselbe Struktur nur einmal pflegen.
+- **A – Hierarchie.** Eure Forschungsbereiche übernehmen die Funktion von Abteilungen oder ihr habt eine klassische Abteilungsstruktur. Legt sie und die zugehörigen Arbeitsgruppen als **Organisationseinheiten** an. So müsst ihr dieselbe Struktur nur einmal pflegen und alle untergeordneten Einheiten werden automatisch berücksichtigt.
 - **B – Matrixorganisation.** Die Spalten zeigen, zu welcher Abteilung die Arbeitsgruppen gehören. Die Zeilen zeigen, welche Gruppen über Abteilungsgrenzen hinweg am selben Thema arbeiten. AG 1 und AG 3 forschen zum Klima, AG 2 und AG 4 zur Biodiversität. In OSIRIS legt ihr Abteilungen und Arbeitsgruppen als **Organisationseinheiten** an und verknüpft jede Arbeitsgruppe mit einem oder mehreren **Forschungsbereichen**.
 - **C – Themenorientierung.** Ihr ordnet Personen direkt einem oder mehreren Themen zu. Wenn ihr keine festen Gruppen abbilden möchtet, genügen **Forschungsbereiche**.
 
-**Initiativen** könnt ihr in allen drei Modellen ergänzen, etwa wenn mehrere Forschende gemeinsam einen regionalen Klimaatlas erstellen und ihr die Ergebnisse dieses Vorhabens dokumentieren möchtet.
-
-!!! info "Initiativen ab Version 3.0.0"
-    Initiativen und ihre optionalen Objectives stehen ab OSIRIS **3.0.0** zur Verfügung. In der Beta können Darstellung und Bedienung noch angepasst werden. Forschungsbereiche und Organisationseinheiten gibt es bereits in früheren Versionen.
+**Initiativen** könnt ihr in allen drei Modellen ergänzen, etwa wenn mehrere Forschende gemeinsam einen regionalen Klimaatlas erstellen und ihr die Ergebnisse dieses Vorhabens dokumentieren möchtet. Initiativen und ihre optionalen Objectives stehen ab OSIRIS **3.0.0** zur Verfügung. 
 
 ## 1. Forschungsbereiche: thematische Querschnitte
 
