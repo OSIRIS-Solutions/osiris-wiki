@@ -1,4 +1,4 @@
-## Breaking Changes in der Portfolio-API v3.0
+# Breaking Changes in der Portfolio-API v3.0
 
 Diese Übersicht beschreibt die beim Vergleich von OSIRIS 2.1.6 und 3.0.0 beobachteten Änderungen. Alle Endpunkte sind relativ zu `/portfolio` angegeben.
 
