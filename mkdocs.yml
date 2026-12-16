@@ -205,6 +205,7 @@ nav:
         - api/research/openalex-topics.md
     - Portfolio API:
       - api/portfolio/index.md
+      - api/portfolio/3-0-breaking-changes.md
       - api/portfolio/initiatives.md
       - api/portfolio/settings.md
       - Publications & Activities:
